@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAE Credit Card Finder - Apply Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1920x1080/1a202c/ffffff?text=Dubai+Skyline') no-repeat center center/cover;
+        }
+        .card-hover-effect {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        /* Modal styles */
+        .modal {
+            transition: opacity 0.3s ease;
+        }
+        .modal-content {
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800"><i class="fas fa-credit-card text-blue-600"></i> UAE Cards</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#featured-cards" class="text-gray-600 hover:text-blue-600">Featured Cards</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-blue-600">How It Works</a>
+                <a href="#faq" class="text-gray-600 hover:text-blue-600">FAQs</a>
+            </div>
+            <button id="creditLimitCheckBtn" class="bg-blue-600 text-white font-semibold py-2 px-5 rounded-lg hover:bg-blue-700 transition duration-300">
+                Check Credit Limit
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section text-white py-24 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">Find Your Perfect Credit Card in the UAE</h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-3xl mx-auto">Compare top offers from leading banks and apply online in minutes. Fast, simple, and secure.</p>
+                <a href="#featured-cards" class="bg-white text-blue-600 font-bold text-lg py-3 px-8 rounded-full hover:bg-gray-200 transition duration-300">
+                    Explore Cards
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Cards Section -->
+        <section id="featured-cards" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Top Credit Card Offers</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">We've handpicked the best credit cards for cashback, travel, and rewards. Find the one that fits your lifestyle.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1: Emirates NBD -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover-effect">
+                        <div class="p-8">
+                            <img src="https://placehold.co/100x40/ffffff/000000?text=Emirates+NBD" alt="Emirates NBD Logo" class="h-10 mb-6">
+                            <h3 class="font-bold text-xl mb-2 text-gray-900">Emirates NBD U By Emaar</h3>
+                            <p class="text-gray-600 mb-4">Earn up to 5% back in Upoints on all your spending. Perfect for shoppers and diners.</p>
+                            <ul class="text-sm space-y-2 mb-6">
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> No Annual Fee</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Cinema discounts</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Airport lounge access</li>
+                            </ul>
+                            <button class="w-full bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition duration-300">Apply Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: FAB -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover-effect">
+                        <div class="p-8">
+                            <img src="https://placehold.co/100x40/ffffff/000000?text=FAB" alt="FAB Logo" class="h-10 mb-6">
+                            <h3 class="font-bold text-xl mb-2 text-gray-900">FAB Cashback Credit Card</h3>
+                            <p class="text-gray-600 mb-4">Unlimited cashback on every purchase. Simple and rewarding for everyday use.</p>
+                            <ul class="text-sm space-y-2 mb-6">
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Up to 5% Cashback</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> No minimum spend</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Welcome bonus</li>
+                            </ul>
+                            <button class="w-full bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition duration-300">Apply Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: ADCB -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover-effect">
+                        <div class="p-8">
+                            <img src="https://placehold.co/100x40/ffffff/000000?text=ADCB" alt="ADCB Logo" class="h-10 mb-6">
+                            <h3 class="font-bold text-xl mb-2 text-gray-900">ADCB Traveller Card</h3>
+                            <p class="text-gray-600 mb-4">Your ultimate travel companion. Earn miles, get free flights, and enjoy travel perks.</p>
+                            <ul class="text-sm space-y-2 mb-6">
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> 1 TouchPoint per AED 1</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Complimentary travel insurance</li>
+                                <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Global lounge access</li>
+                            </ul>
+                            <button class="w-full bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition duration-300">Apply Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Apply in 3 Simple Steps</h2>
+                <div class="flex flex-col md:flex-row text-center gap-8 md:gap-12">
+                    <!-- Step 1 -->
+                    <div class="flex-1">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
+                        <h3 class="text-xl font-semibold mb-2">Compare Cards</h3>
+                        <p class="text-gray-600">Browse and compare the features of top credit cards to find the best match for you.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex-1">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
+                        <h3 class="text-xl font-semibold mb-2">Fill Application</h3>
+                        <p class="text-gray-600">Complete a simple and secure online application form with your basic details.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex-1">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
+                        <h3 class="text-xl font-semibold mb-2">Get Approved</h3>
+                        <p class="text-gray-600">Receive a quick response from the bank and get your new card delivered to your doorstep.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Frequently Asked Questions</h2>
+                <div class="max-w-3xl mx-auto space-y-4">
+                    <div class="border border-gray-200 rounded-lg">
+                        <button class="w-full text-left p-4 font-semibold text-gray-800 focus:outline-none">
+                            What documents are required to apply for a credit card?
+                        </button>
+                        <div class="p-4 pt-0 text-gray-600 hidden">
+                            Typically, you will need your Emirates ID, passport with visa page, and a salary certificate or recent bank statements. Requirements may vary by bank.
+                        </div>
+                    </div>
+                     <div class="border border-gray-200 rounded-lg">
+                        <button class="w-full text-left p-4 font-semibold text-gray-800 focus:outline-none">
+                            What is the minimum salary requirement?
+                        </button>
+                        <div class="p-4 pt-0 text-gray-600 hidden">
+                           Minimum salary requirements generally start from AED 5,000 per month, but this can differ significantly based on the bank and the specific card.
+                        </div>
+                    </div>
+                     <div class="border border-gray-200 rounded-lg">
+                        <button class="w-full text-left p-4 font-semibold text-gray-800 focus:outline-none">
+                            How long does the approval process take?
+                        </button>
+                        <div class="p-4 pt-0 text-gray-600 hidden">
+                            Initial online approval can be very fast, sometimes within minutes. The complete process, including document verification and card delivery, usually takes 5-7 business days.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 UAE Credit Card Finder. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Disclaimer: We are a comparison website and not a bank. All applications are subject to the bank's terms and conditions.</p>
+        </div>
+    </footer>
+
+
+    <!-- Credit Limit Checker Modal -->
+    <div id="limitModal" class="modal fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50 opacity-0 pointer-events-none">
+        <div id="modalContent" class="modal-content bg-white rounded-lg shadow-xl w-full max-w-md p-8 transform -translate-y-10">
+            <div class="flex justify-between items-center mb-6">
+                <h2 id="modalTitle" class="text-2xl font-bold text-gray-800">Check Your Credit Limit</h2>
+                <button id="closeModalBtn" class="text-gray-500 hover:text-gray-800 text-2xl">&times;</button>
+            </div>
+            
+            <!-- Step 1: Limit Calculator Form -->
+            <div id="limitForm">
+                <p class="text-gray-600 mb-6">Enter your details to get an estimated credit limit. This is an approximation and not a guaranteed offer.</p>
+                <form>
+                    <div class="mb-4">
+                        <label for="monthlyIncome" class="block text-gray-700 font-semibold mb-2">Monthly Income (AED)</label>
+                        <input type="number" id="monthlyIncome" placeholder="e.g., 15000" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <p id="incomeError" class="text-red-500 text-sm mt-1 hidden">Monthly income must be greater than AED 500.</p>
+                    </div>
+                    <div class="mb-6">
+                        <label for="employmentType" class="block text-gray-700 font-semibold mb-2">Employment Type</label>
+                        <select id="employmentType" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option>Salaried</option>
+                            <option>Self-employed</option>
+                        </select>
+                    </div>
+                    <button id="calculateLimitBtn" type="button" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition duration-300">
+                        Calculate Estimated Limit
+                    </button>
+                </form>
+            </div>
+
+            <!-- Step 2: Limit Result Display -->
+            <div id="limitResult" class="hidden text-center">
+                 <h3 class="text-xl font-bold text-gray-800 mb-2">Your Estimated Credit Limit</h3>
+                 <p class="text-4xl font-bold text-blue-600 mb-4" id="estimatedLimit"></p>
+                 <p class="text-gray-600 mb-6">This is a rough estimate. The final limit is determined by the bank. Ready to proceed?</p>
+                 <div class="space-y-3">
+                     <button id="applyFromModalBtn" class="w-full bg-green-600 text-white font-bold py-3 rounded-lg hover:bg-green-700 transition duration-300">
+                        Apply Now
+                     </button>
+                     <button id="recalculateBtn" class="w-full bg-gray-200 text-gray-700 font-bold py-3 rounded-lg hover:bg-gray-300 transition duration-300">
+                        Recalculate
+                     </button>
+                 </div>
+            </div>
+
+            <!-- Step 3: Application Form -->
+            <div id="applicationForm" class="hidden">
+                 <p class="text-gray-600 mb-6">Please provide your details below. A bank representative will contact you shortly.</p>
+                 <form>
+                    <div class="mb-4">
+                        <label for="fullName" class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Your full name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="mb-4">
+                        <label for="phone" class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="05X XXX XXXX" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="mb-6">
+                        <label for="bank" class="block text-gray-700 font-semibold mb-2">Preferred Bank</label>
+                        <select id="bank" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option>Emirates NBD</option>
+                            <option>First Abu Dhabi Bank (FAB)</option>
+                            <option>Abu Dhabi Commercial Bank (ADCB)</option>
+                            <option>Other / Not Sure</option>
+                        </select>
+                    </div>
+                    <button id="submitApplicationBtn" type="button" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition duration-300">
+                        Submit Application
+                    </button>
+                 </form>
+            </div>
+
+            <!-- Step 4: Submission Success -->
+            <div id="submissionSuccess" class="hidden text-center">
+                <div class="mx-auto bg-green-100 rounded-full h-20 w-20 flex items-center justify-center mb-4">
+                    <i class="fas fa-check-circle text-5xl text-green-600"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Application Submitted!</h3>
+                <p class="text-gray-600">Thank you! A representative from your chosen bank will be in touch with you soon to complete the process.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // FAQ Accordion
+            const faqButtons = document.querySelectorAll('#faq button');
+            faqButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const isVisible = !content.classList.contains('hidden');
+                    // Hide all others
+                    faqButtons.forEach(b => {
+                        if (b !== button) {
+                            b.nextElementSibling.classList.add('hidden');
+                        }
+                    });
+                    // Toggle current
+                    content.classList.toggle('hidden');
+                });
+            });
+
+            // Modal Logic
+            const limitModal = document.getElementById('limitModal');
+            const modalContent = document.getElementById('modalContent');
+            const modalTitle = document.getElementById('modalTitle');
+            const openModalBtn = document.getElementById('creditLimitCheckBtn');
+            const closeModalBtn = document.getElementById('closeModalBtn');
+            
+            const calculateLimitBtn = document.getElementById('calculateLimitBtn');
+            const recalculateBtn = document.getElementById('recalculateBtn');
+            const applyFromModalBtn = document.getElementById('applyFromModalBtn');
+            const submitApplicationBtn = document.getElementById('submitApplicationBtn');
+
+            const limitForm = document.getElementById('limitForm');
+            const limitResult = document.getElementById('limitResult');
+            const applicationForm = document.getElementById('applicationForm');
+            const submissionSuccess = document.getElementById('submissionSuccess');
+
+            const estimatedLimitText = document.getElementById('estimatedLimit');
+            const incomeError = document.getElementById('incomeError');
+
+            const openModal = () => {
+                limitModal.classList.remove('opacity-0', 'pointer-events-none');
+                modalContent.classList.remove('-translate-y-10');
+            };
+
+            const closeModal = () => {
+                limitModal.classList.add('opacity-0');
+                modalContent.classList.add('-translate-y-10');
+                setTimeout(() => {
+                    limitModal.classList.add('pointer-events-none');
+                    // Reset all modal views to initial state
+                    limitForm.classList.remove('hidden');
+                    limitResult.classList.add('hidden');
+                    applicationForm.classList.add('hidden');
+                    submissionSuccess.classList.add('hidden');
+                    modalTitle.textContent = 'Check Your Credit Limit';
+                    // Clear all form fields
+                    limitForm.querySelector('form').reset();
+                    applicationForm.querySelector('form').reset();
+                    incomeError.classList.add('hidden');
+                }, 300);
+            };
+
+            openModalBtn.addEventListener('click', openModal);
+            closeModalBtn.addEventListener('click', closeModal);
+            limitModal.addEventListener('click', (e) => {
+                if (e.target === limitModal) {
+                    closeModal();
+                }
+            });
+
+            calculateLimitBtn.addEventListener('click', () => {
+                incomeError.classList.add('hidden');
+                const income = parseFloat(document.getElementById('monthlyIncome').value) || 0;
+
+                if (income <= 500) {
+                    incomeError.classList.remove('hidden');
+                    return;
+                }
+
+                // Simple estimation logic (for demonstration purposes)
+                // Banks use complex Debt-Burden Ratio (DBR) calculations. This is a simplified version.
+                // A common DBR cap is 50%.
+                // Let's assume the credit limit is 2x to 3x the available monthly income.
+                const availableIncome = income * 0.5;
+                if (availableIncome <= 0) {
+                     estimatedLimitText.textContent = "Not eligible";
+                } else {
+                    const randomMultiplier = 2.0 + Math.random(); // between 2.0 and 3.0
+                    let limit = Math.round((availableIncome * randomMultiplier) / 500) * 500; // Round to nearest 500
+                    limit = Math.max(5000, limit); // Set a minimum limit
+                    estimatedLimitText.textContent = `AED ${limit.toLocaleString()}`;
+                }
+
+                limitForm.classList.add('hidden');
+                limitResult.classList.remove('hidden');
+            });
+
+            recalculateBtn.addEventListener('click', () => {
+                limitResult.classList.add('hidden');
+                limitForm.classList.remove('hidden');
+                limitForm.querySelector('form').reset();
+                incomeError.classList.add('hidden');
+            });
+
+            applyFromModalBtn.addEventListener('click', () => {
+                limitResult.classList.add('hidden');
+                applicationForm.classList.remove('hidden');
+                modalTitle.textContent = 'Complete Your Application';
+            });
+
+            submitApplicationBtn.addEventListener('click', () => {
+                const name = document.getElementById('fullName').value;
+                const email = document.getElementById('email').value;
+                const phone = document.getElementById('phone').value;
+
+                if (!name || !email || !phone) {
+                    alert('Please fill in all the required fields.');
+                    return;
+                }
+
+                // Here you would typically send the data to a server
+                console.log('Application Submitted:', { name, email, phone });
+
+                applicationForm.classList.add('hidden');
+                submissionSuccess.classList.remove('hidden');
+                modalTitle.textContent = 'Success!';
+            });
+        });
+    </script>
+
+</body>
+</html>
+
+
